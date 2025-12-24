@@ -1,0 +1,10 @@
+version: "3.9"
+
+services:
+  ruby4:
+    build: .
+    container_name: ruby4_preview
+    volumes:
+      - .:/app
+    environment:
+      RUBY_BOX: 1
