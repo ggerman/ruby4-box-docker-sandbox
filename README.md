@@ -59,4 +59,5 @@ No Ruby installation is required on the host machine.
 Build the image:
 
 ```bash
-docker compose build
+docker compose run --rm ruby4 sh
+docker compose run --rm ruby4 irb
